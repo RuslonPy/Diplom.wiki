@@ -1,0 +1,1 @@
+![](https://github.com/RuslonPy/Diplom/blob/master/Diagram%202019-10-15%2013-48-10.png)
