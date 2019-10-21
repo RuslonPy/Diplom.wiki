@@ -1,9 +1,9 @@
-Requierements of User
-Using Convolutional Neural Network
-Find a person which We are seeking
-Create GUI App
-Make A Photo
-Sending To Server should be on Real-Time
-View Results
-Administration side
-Administrator must input data for CRUD
+Requierements
+1. Using Convolutional Neural Network
+2. Find a person which We are seeking
+3. Create GUI App
+4. Make A Photo
+5. Sending To Server should be on Real-Time
+6. View Results
+* Administration side
+1. Administrator can CRUD
